@@ -1,0 +1,10 @@
+
+from pydantic import BaseModel
+
+
+class DocumentUploadResponse(BaseModel):
+    document_id: int
+    filename: str
+    chunk_count: int
+    chunking_strategy: str
+    status: str
